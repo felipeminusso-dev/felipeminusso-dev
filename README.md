@@ -1,3 +1,5 @@
+![Banner de Felipe Minusso](assets/banner-linkedin-felipe-minusso.png)
+
 # Olá, eu sou Felipe Minusso
 
 Estagiário de TI e estudante de Análise e Desenvolvimento de Sistemas na PUCPR, com previsão de conclusão em 2028, em Londrina/PR. Tenho foco em desenvolvimento de software e automação de processos, aplicando o que estudo em projetos reais e acadêmicos.
