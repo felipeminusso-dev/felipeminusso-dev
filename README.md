@@ -1,4 +1,4 @@
-![Banner de Felipe Minusso](assets/banner-linkedin-felipe-minusso.png)
+![Banner de Felipe Minusso](assets/banner-github-felipe-minusso.png)
 
 # Olá, eu sou Felipe Minusso
 
